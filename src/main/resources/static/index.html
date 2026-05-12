@@ -1,0 +1,33 @@
+<meta charset="UTF-8">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/style.css">
+    <title>URL Shortener & Hugger</title>
+</head>
+<body>
+<button class="theme-toggle" id="themeBtn">🌓</button>
+<div class="container">
+    <div class="card">
+        <h1>URL Hugger</h1>
+        <p>Shorten links and extract metadata</p>
+
+        <input type="text" id="urlInput" placeholder="https://example.com">
+        <button onclick="hugLink()">Shorten & Extract</button>
+
+        <div id="result" style="display:none; text-align: left; margin-top: 20px;">
+            <hr style="border: 0.5px solid var(--border-color); margin: 20px 0;">
+
+            <div id="shortLinkContainer" style="margin-bottom:15px; padding:15px; background:var(--accent-color); border-radius:12px; color:white; text-align: center;">
+                <strong>Short Link:</strong> <a id="resShortUrl" href="#" target="_blank" style="color:white; font-weight: bold;"></a>
+            </div>
+
+            <h3 id="resTitle"></h3>
+            <p id="resDesc" style="font-size: 0.9rem; opacity: 0.8;"></p>
+            <img id="resImg" class="preview-img" src="">
+        </div>
+    </div>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>
