@@ -1,4 +1,4 @@
-URL Hugger - My First Full-Stack Project
+URL Shortner - My First Full-Stack Project
 Hi there! I'm Sumit, and this is my first complete full-stack application. URL Hugger is a tool designed to make links more manageable by shortening them and providing a rich metadata preview (title, description, and image) from the target website.
 
 Features
